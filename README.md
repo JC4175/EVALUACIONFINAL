@@ -8,6 +8,8 @@ Proyecto grupal de **Análisis de Algoritmos y Estrategias de Programación**. C
 - Rey Saldaña, Boris Igor
 - Roman Tito, Carlos Jhojan
 - Silva Alcalde, Marco Antonio
+- Sulca Portocarrero, Andry Jareh
+- Quispe Huaman, Erick Edison
 
 ## Estructura del repositorio
 
